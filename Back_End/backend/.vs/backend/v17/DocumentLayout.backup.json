@@ -1,0 +1,533 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DSA_Lab_Project\\Back_End\\backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|d:\\dsa_lab_project\\back_end\\backend\\dl\\friendrequestdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|solutionrelative:dl\\friendrequestdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|D:\\DSA_Lab_Project\\Back_End\\backend\\bl\\friendrequestbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|solutionrelative:bl\\friendrequestbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|D:\\DSA_Lab_Project\\Back_End\\backend\\bl\\friendbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|solutionrelative:bl\\friendbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|D:\\DSA_Lab_Project\\Back_End\\backend\\dl\\frienddl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|solutionrelative:dl\\frienddl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|D:\\DSA_Lab_Project\\Back_End\\backend\\bl\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|solutionrelative:bl\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|D:\\DSA_Lab_Project\\Back_End\\backend\\bl\\models\\friendrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|solutionrelative:bl\\models\\friendrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|D:\\DSA_Lab_Project\\Back_End\\backend\\bl\\models\\friend.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|solutionrelative:bl\\models\\friend.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|D:\\DSA_Lab_Project\\Back_End\\backend\\bl\\userbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|solutionrelative:bl\\userbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|D:\\DSA_Lab_Project\\Back_End\\backend\\bl\\models\\like.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|solutionrelative:bl\\models\\like.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|D:\\DSA_Lab_Project\\Back_End\\backend\\bl\\likes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|solutionrelative:bl\\likes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|D:\\DSA_Lab_Project\\Back_End\\backend\\ds\\linkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|solutionrelative:ds\\linkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|D:\\DSA_Lab_Project\\Back_End\\backend\\dl\\userdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|solutionrelative:dl\\userdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|D:\\DSA_Lab_Project\\Back_End\\backend\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|solutionrelative:databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|D:\\DSA_Lab_Project\\Back_End\\backend\\loggedinuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|solutionrelative:loggedinuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|D:\\DSA_Lab_Project\\Back_End\\backend\\bl\\postwithlikes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|solutionrelative:bl\\postwithlikes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|D:\\DSA_Lab_Project\\Back_End\\backend\\dl\\commentsdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|solutionrelative:dl\\commentsdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|D:\\DSA_Lab_Project\\Back_End\\backend\\bl\\models\\historyaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|solutionrelative:bl\\models\\historyaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|D:\\DSA_Lab_Project\\Back_End\\backend\\bl\\historyitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|solutionrelative:bl\\historyitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|D:\\DSA_Lab_Project\\Back_End\\backend\\bl\\commentsbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|solutionrelative:bl\\commentsbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|D:\\DSA_Lab_Project\\Back_End\\backend\\bl\\models\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|solutionrelative:bl\\models\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|D:\\DSA_Lab_Project\\Back_End\\backend\\dl\\postdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|solutionrelative:dl\\postdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|D:\\DSA_Lab_Project\\Back_End\\backend\\bl\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|solutionrelative:bl\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|D:\\DSA_Lab_Project\\Back_End\\backend\\bl\\historymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|solutionrelative:bl\\historymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|D:\\DSA_Lab_Project\\Back_End\\backend\\dl\\likesdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|solutionrelative:dl\\likesdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|D:\\DSA_Lab_Project\\Back_End\\backend\\ds\\dequeue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|solutionrelative:ds\\dequeue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|D:\\DSA_Lab_Project\\Back_End\\backend\\ds\\stack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|solutionrelative:ds\\stack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|D:\\DSA_Lab_Project\\Back_End\\backend\\ds\\dequeuenode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|solutionrelative:ds\\dequeuenode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|D:\\DSA_Lab_Project\\Back_End\\backend\\ds\\queue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|solutionrelative:ds\\queue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|D:\\DSA_Lab_Project\\Back_End\\backend\\hashinghelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|solutionrelative:hashinghelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|D:\\DSA_Lab_Project\\Back_End\\backend\\ds\\node.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|solutionrelative:ds\\node.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|D:\\DSA_Lab_Project\\Back_End\\backend\\usercontrol1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F951D407-9BA8-44EE-A8B2-D00552845117}|backend.csproj|solutionrelative:usercontrol1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FriendRequestDL.cs",
+              "DocumentMoniker": "D:\\DSA_Lab_Project\\Back_End\\backend\\DL\\FriendRequestDL.cs",
+              "RelativeDocumentMoniker": "DL\\FriendRequestDL.cs",
+              "ToolTip": "D:\\DSA_Lab_Project\\Back_End\\backend\\DL\\FriendRequestDL.cs",
+              "RelativeToolTip": "DL\\FriendRequestDL.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAkwFUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:49:46.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FriendRequestBL.cs",
+              "DocumentMoniker": "D:\\DSA_Lab_Project\\Back_End\\backend\\BL\\FriendRequestBL.cs",
+              "RelativeDocumentMoniker": "BL\\FriendRequestBL.cs",
+              "ToolTip": "D:\\DSA_Lab_Project\\Back_End\\backend\\BL\\FriendRequestBL.cs",
+              "RelativeToolTip": "BL\\FriendRequestBL.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwDkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:51:35.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FriendBL.cs",
+              "DocumentMoniker": "D:\\DSA_Lab_Project\\Back_End\\backend\\BL\\FriendBL.cs",
+              "RelativeDocumentMoniker": "BL\\FriendBL.cs",
+              "ToolTip": "D:\\DSA_Lab_Project\\Back_End\\backend\\BL\\FriendBL.cs",
+              "RelativeToolTip": "BL\\FriendBL.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwBUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:50:23.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FriendDL.cs",
+              "DocumentMoniker": "D:\\DSA_Lab_Project\\Back_End\\backend\\DL\\FriendDL.cs",
+              "RelativeDocumentMoniker": "DL\\FriendDL.cs",
+              "ToolTip": "D:\\DSA_Lab_Project\\Back_End\\backend\\DL\\FriendDL.cs",
+              "RelativeToolTip": "DL\\FriendDL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:48:49.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\DSA_Lab_Project\\Back_End\\backend\\BL\\Models\\User.cs",
+              "RelativeDocumentMoniker": "BL\\Models\\User.cs",
+              "ToolTip": "D:\\DSA_Lab_Project\\Back_End\\backend\\BL\\Models\\User.cs",
+              "RelativeToolTip": "BL\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:48:24.05Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FriendRequest.cs",
+              "DocumentMoniker": "D:\\DSA_Lab_Project\\Back_End\\backend\\BL\\Models\\FriendRequest.cs",
+              "RelativeDocumentMoniker": "BL\\Models\\FriendRequest.cs",
+              "ToolTip": "D:\\DSA_Lab_Project\\Back_End\\backend\\BL\\Models\\FriendRequest.cs",
+              "RelativeToolTip": "BL\\Models\\FriendRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:48:06.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Friend.cs",
+              "DocumentMoniker": "D:\\DSA_Lab_Project\\Back_End\\backend\\BL\\Models\\Friend.cs",
+              "RelativeDocumentMoniker": "BL\\Models\\Friend.cs",
+              "ToolTip": "D:\\DSA_Lab_Project\\Back_End\\backend\\BL\\Models\\Friend.cs",
+              "RelativeToolTip": "BL\\Models\\Friend.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:47:32.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserBL.cs",
+              "DocumentMoniker": "D:\\DSA_Lab_Project\\Back_End\\backend\\BL\\UserBL.cs",
+              "RelativeDocumentMoniker": "BL\\UserBL.cs",
+              "ToolTip": "D:\\DSA_Lab_Project\\Back_End\\backend\\BL\\UserBL.cs",
+              "RelativeToolTip": "BL\\UserBL.cs",
+              "ViewState": "AgIAANEAAAAAAAAAAAAmwPcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T13:48:50.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoggedInUser.cs",
+              "DocumentMoniker": "D:\\DSA_Lab_Project\\Back_End\\backend\\LoggedInUser.cs",
+              "RelativeDocumentMoniker": "LoggedInUser.cs",
+              "ToolTip": "D:\\DSA_Lab_Project\\Back_End\\backend\\LoggedInUser.cs",
+              "RelativeToolTip": "LoggedInUser.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwCUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T13:48:23.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "D:\\DSA_Lab_Project\\Back_End\\backend\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "DatabaseHelper.cs",
+              "ToolTip": "D:\\DSA_Lab_Project\\Back_End\\backend\\DatabaseHelper.cs",
+              "RelativeToolTip": "DatabaseHelper.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAowIEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T13:44:49.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserDL.cs",
+              "DocumentMoniker": "D:\\DSA_Lab_Project\\Back_End\\backend\\DL\\UserDL.cs",
+              "RelativeDocumentMoniker": "DL\\UserDL.cs",
+              "ToolTip": "D:\\DSA_Lab_Project\\Back_End\\backend\\DL\\UserDL.cs",
+              "RelativeToolTip": "DL\\UserDL.cs",
+              "ViewState": "AgIAALcAAAAAAAAAAAAkwM0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T13:49:10.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LinkedList.cs",
+              "DocumentMoniker": "D:\\DSA_Lab_Project\\Back_End\\backend\\DS\\LinkedList.cs",
+              "RelativeDocumentMoniker": "DS\\LinkedList.cs",
+              "ToolTip": "D:\\DSA_Lab_Project\\Back_End\\backend\\DS\\LinkedList.cs",
+              "RelativeToolTip": "DS\\LinkedList.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAA5wG8AAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T14:42:12.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Likes.cs",
+              "DocumentMoniker": "D:\\DSA_Lab_Project\\Back_End\\backend\\BL\\Likes.cs",
+              "RelativeDocumentMoniker": "BL\\Likes.cs",
+              "ToolTip": "D:\\DSA_Lab_Project\\Back_End\\backend\\BL\\Likes.cs",
+              "RelativeToolTip": "BL\\Likes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T21:15:49.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Like.cs",
+              "DocumentMoniker": "D:\\DSA_Lab_Project\\Back_End\\backend\\BL\\Models\\Like.cs",
+              "RelativeDocumentMoniker": "BL\\Models\\Like.cs",
+              "ToolTip": "D:\\DSA_Lab_Project\\Back_End\\backend\\BL\\Models\\Like.cs",
+              "RelativeToolTip": "BL\\Models\\Like.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T21:00:19.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PostWithLikes.cs",
+              "DocumentMoniker": "D:\\DSA_Lab_Project\\Back_End\\backend\\BL\\PostWithLikes.cs",
+              "RelativeDocumentMoniker": "BL\\PostWithLikes.cs",
+              "ToolTip": "D:\\DSA_Lab_Project\\Back_End\\backend\\BL\\PostWithLikes.cs",
+              "RelativeToolTip": "BL\\PostWithLikes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T14:33:18.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CommentsDL.cs",
+              "DocumentMoniker": "D:\\DSA_Lab_Project\\Back_End\\backend\\DL\\CommentsDL.cs",
+              "RelativeDocumentMoniker": "DL\\CommentsDL.cs",
+              "ToolTip": "D:\\DSA_Lab_Project\\Back_End\\backend\\DL\\CommentsDL.cs",
+              "RelativeToolTip": "DL\\CommentsDL.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAQwBsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T20:23:25.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PostDL.cs",
+              "DocumentMoniker": "D:\\DSA_Lab_Project\\Back_End\\backend\\DL\\PostDL.cs",
+              "RelativeDocumentMoniker": "DL\\PostDL.cs",
+              "ToolTip": "D:\\DSA_Lab_Project\\Back_End\\backend\\DL\\PostDL.cs",
+              "RelativeToolTip": "DL\\PostDL.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwG0AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T16:42:51.738Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{68487888-204a-11d3-87eb-00c04f7971a5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "HistoryItem.cs",
+              "DocumentMoniker": "D:\\DSA_Lab_Project\\Back_End\\backend\\BL\\HistoryItem.cs",
+              "RelativeDocumentMoniker": "BL\\HistoryItem.cs",
+              "ToolTip": "D:\\DSA_Lab_Project\\Back_End\\backend\\BL\\HistoryItem.cs",
+              "RelativeToolTip": "BL\\HistoryItem.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAwBEAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T23:03:08.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CommentsBL.cs",
+              "DocumentMoniker": "D:\\DSA_Lab_Project\\Back_End\\backend\\BL\\CommentsBL.cs",
+              "RelativeDocumentMoniker": "BL\\CommentsBL.cs",
+              "ToolTip": "D:\\DSA_Lab_Project\\Back_End\\backend\\BL\\CommentsBL.cs",
+              "RelativeToolTip": "BL\\CommentsBL.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAowCMAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T21:16:56.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "HistoryAction.cs",
+              "DocumentMoniker": "D:\\DSA_Lab_Project\\Back_End\\backend\\BL\\Models\\HistoryAction.cs",
+              "RelativeDocumentMoniker": "BL\\Models\\HistoryAction.cs",
+              "ToolTip": "D:\\DSA_Lab_Project\\Back_End\\backend\\BL\\Models\\HistoryAction.cs",
+              "RelativeToolTip": "BL\\Models\\HistoryAction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T20:59:36.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Comment.cs",
+              "DocumentMoniker": "D:\\DSA_Lab_Project\\Back_End\\backend\\BL\\Models\\Comment.cs",
+              "RelativeDocumentMoniker": "BL\\Models\\Comment.cs",
+              "ToolTip": "D:\\DSA_Lab_Project\\Back_End\\backend\\BL\\Models\\Comment.cs",
+              "RelativeToolTip": "BL\\Models\\Comment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T20:58:43.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "HistoryManager.cs",
+              "DocumentMoniker": "D:\\DSA_Lab_Project\\Back_End\\backend\\BL\\HistoryManager.cs",
+              "RelativeDocumentMoniker": "BL\\HistoryManager.cs",
+              "ToolTip": "D:\\DSA_Lab_Project\\Back_End\\backend\\BL\\HistoryManager.cs",
+              "RelativeToolTip": "BL\\HistoryManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T20:45:47.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "LikesDL.cs",
+              "DocumentMoniker": "D:\\DSA_Lab_Project\\Back_End\\backend\\DL\\LikesDL.cs",
+              "RelativeDocumentMoniker": "DL\\LikesDL.cs",
+              "ToolTip": "D:\\DSA_Lab_Project\\Back_End\\backend\\DL\\LikesDL.cs",
+              "RelativeToolTip": "DL\\LikesDL.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T20:33:19.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Dequeue.cs",
+              "DocumentMoniker": "D:\\DSA_Lab_Project\\Back_End\\backend\\DS\\Dequeue.cs",
+              "RelativeDocumentMoniker": "DS\\Dequeue.cs",
+              "ToolTip": "D:\\DSA_Lab_Project\\Back_End\\backend\\DS\\Dequeue.cs",
+              "RelativeToolTip": "DS\\Dequeue.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAA0wJUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T17:38:30.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DequeueNode.cs",
+              "DocumentMoniker": "D:\\DSA_Lab_Project\\Back_End\\backend\\DS\\DequeueNode.cs",
+              "RelativeDocumentMoniker": "DS\\DequeueNode.cs",
+              "ToolTip": "D:\\DSA_Lab_Project\\Back_End\\backend\\DS\\DequeueNode.cs",
+              "RelativeToolTip": "DS\\DequeueNode.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T17:37:56.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Post.cs",
+              "DocumentMoniker": "D:\\DSA_Lab_Project\\Back_End\\backend\\BL\\Post.cs",
+              "RelativeDocumentMoniker": "BL\\Post.cs",
+              "ToolTip": "D:\\DSA_Lab_Project\\Back_End\\backend\\BL\\Post.cs",
+              "RelativeToolTip": "BL\\Post.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAnwDIAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T21:40:24.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Stack.cs",
+              "DocumentMoniker": "D:\\DSA_Lab_Project\\Back_End\\backend\\DS\\Stack.cs",
+              "RelativeDocumentMoniker": "DS\\Stack.cs",
+              "ToolTip": "D:\\DSA_Lab_Project\\Back_End\\backend\\DS\\Stack.cs",
+              "RelativeToolTip": "DS\\Stack.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAADcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T15:24:46.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Queue.cs",
+              "DocumentMoniker": "D:\\DSA_Lab_Project\\Back_End\\backend\\DS\\Queue.cs",
+              "RelativeDocumentMoniker": "DS\\Queue.cs",
+              "ToolTip": "D:\\DSA_Lab_Project\\Back_End\\backend\\DS\\Queue.cs",
+              "RelativeToolTip": "DS\\Queue.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwFcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T15:24:43.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "node.cs",
+              "DocumentMoniker": "D:\\DSA_Lab_Project\\Back_End\\backend\\DS\\node.cs",
+              "RelativeDocumentMoniker": "DS\\node.cs",
+              "ToolTip": "D:\\DSA_Lab_Project\\Back_End\\backend\\DS\\node.cs",
+              "RelativeToolTip": "DS\\node.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T15:24:42.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "HashingHelper.cs",
+              "DocumentMoniker": "D:\\DSA_Lab_Project\\Back_End\\backend\\HashingHelper.cs",
+              "RelativeDocumentMoniker": "HashingHelper.cs",
+              "ToolTip": "D:\\DSA_Lab_Project\\Back_End\\backend\\HashingHelper.cs",
+              "RelativeToolTip": "HashingHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T13:47:58.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "UserControl1.cs [Design]",
+              "DocumentMoniker": "D:\\DSA_Lab_Project\\Back_End\\backend\\UserControl1.cs",
+              "RelativeDocumentMoniker": "UserControl1.cs",
+              "ToolTip": "D:\\DSA_Lab_Project\\Back_End\\backend\\UserControl1.cs [Design]",
+              "RelativeToolTip": "UserControl1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T13:43:04.682Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
